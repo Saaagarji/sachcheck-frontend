@@ -24,7 +24,7 @@ Build output `.open-next/` is git-ignored.
 `NEXT_PUBLIC_API_BASE` is inlined by Next at **build** time, so it must be
 present when the Worker is built:
 
-    NEXT_PUBLIC_API_BASE=https://api.sachcheck.tech
+    NEXT_PUBLIC_API_BASE=https://sachcheck-backend.onrender.com
 
 - **Workers Builds (CI):** Workers & Pages -> the project -> Settings ->
   Build -> *Build variables and secrets*.
